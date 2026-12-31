@@ -1,3 +1,5 @@
+![UI Test Automation — engineering portfolio](docs/portfolio-banner.svg)
+
 # E-commerce UI test automation
 
 **Cypress · Cucumber / Gherkin · JavaScript · Allure**
@@ -33,3 +35,6 @@ flowchart LR
 Install dependencies with `npm ci`. The project includes `npm run cypress:runner` and `npm run cypress:execution`. Review the target URL, test data and selectors first; this historical exercise may no longer match current third-party pages. Only execute against an authorized test environment. Do not send guest checkout data to a live retailer or place real orders.
 
 **Status:** archived-era learning sample retained for portfolio review; current external-site test execution has not been verified.
+
+
+[Ali Sönmez — engineering portfolio](https://github.com/Alisnmez/Alisnmez)
